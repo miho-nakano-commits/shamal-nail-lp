@@ -59,6 +59,14 @@ h2 em { font-style: normal; color: var(--rose); }
 .cta:hover { background: #633747; }
 .cta img { flex: 0 0 21px; }
 
+@media (prefers-reduced-motion: no-preference) {
+  .cta { animation: cta-pulse 2s ease-in-out infinite; }
+}
+@keyframes cta-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(.94); }
+}
+
 .hero {
   --hero-gutter: clamp(16px, 5.6vw, 32px);
   padding-inline: var(--hero-gutter);
