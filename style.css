@@ -92,32 +92,69 @@ h2 em { font-style: normal; color: var(--rose); }
 .story-panels img { width: 100%; height: auto; }
 .story-panels:has(img) { min-height: 0; border: 0; }
 
-.features { background: #f5eee6; }
-.feature-list { display: grid; gap: 27px; }
+.features {
+  --feature-accent: #903c59;
+  background: #fffdfb;
+}
+.features .section-head { margin-bottom: clamp(24px, 5vw, 36px); text-align: left; }
+.features .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: var(--feature-accent);
+}
+.features .eyebrow::before { content: ""; width: 22px; height: 1px; background: #b99363; }
+.features .eyebrow::after { display: none; }
+.features h2 { font-size: clamp(1.65rem, 5vw, 2.35rem); }
+.features h2 em { color: var(--feature-accent); }
+.features .section-head p { margin-top: 11px; }
+.feature-list { display: grid; gap: clamp(16px, 3vw, 23px); }
+.feature {
+  overflow: hidden;
+  background: #fcf6f3;
+  border: 1px solid #ead8dc;
+  border-radius: 15px;
+}
 .feature .photo, .skill .photo { object-fit: cover; width: 100%; height: auto; }
-.feature .photo { aspect-ratio: 1.72; border-radius: 3px; }
-.feature-copy { position: relative; }
-.feature h3 { margin-bottom: 6px; }
+.feature .photo { aspect-ratio: 5 / 3; }
+.feature--3 .photo { object-position: 50% 58%; }
+.feature-copy { padding: clamp(18px, 4vw, 32px); }
+.feature h3 { margin-bottom: 8px; font-size: clamp(1.19rem, 3vw, 1.47rem); }
 .feature p, .skill p { color: var(--muted); }
+.feature p { line-height: 1.72; }
 .index { color: var(--gold); font: italic 1.25rem/1 Georgia, serif; }
-.feature--1 .photo { border-radius: 3px 56px 3px 3px; }
-.feature--1 .feature-copy { padding: 13px 0 0 43px; }
-.feature--1 .index { position: absolute; left: 1px; top: 17px; }
-.feature--2 { padding: 0 12px 15px; background: #eadad4; }
-.feature--2 .photo { width: calc(100% + 12px); max-width: none; margin-left: -12px; aspect-ratio: 1.95; border-radius: 3px 3px 36px 3px; }
-.feature--2 .feature-copy { padding-top: 12px; }
-.feature--2 .index, .feature--3 .index { display: inline-block; margin-bottom: 5px; }
-.feature--3 { background: var(--light); border: 1px solid var(--line); border-top: 3px solid #a46f7b; }
-.feature--3 .photo { aspect-ratio: 1.28; object-position: 50% 56%; border-radius: 0; }
-.feature--3 .feature-copy { padding: 15px; }
-.feature--3 strong { color: var(--rose-deep); font-size: 1.35em; }
-.feature--3 small { display: block; margin-top: 8px; color: var(--muted); font-size: .81rem; line-height: 1.65; }
-.feature--4, .feature--5 { display: grid; grid-template-columns: 30% minmax(0, 1fr); align-items: start; column-gap: 13px; border-top: 1px solid var(--line); padding-top: 13px; }
-.feature--4 .photo, .feature--5 .photo { aspect-ratio: 4/5; }
-.feature--4 .index, .feature--5 .index { display: block; margin-bottom: 6px; }
-.feature--5 { grid-template-columns: minmax(0, 1fr) 30%; }
-.feature--5 .photo { grid-area: 1 / 2; border-radius: 30px 30px 3px 3px; }
-.feature--5 .feature-copy { grid-area: 1 / 1; }
+.feature .index {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  color: var(--feature-accent);
+  font-size: 1.65rem;
+}
+.feature .index::after { content: ""; width: 18px; height: 1px; background: #b99363; }
+.feature strong { color: var(--feature-accent); }
+.feature small { display: block; margin-top: 8px; color: var(--muted); font-size: .81rem; line-height: 1.65; }
+
+@media (min-width: 600px) {
+  .features .section-head br { display: none; }
+  .feature {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "photo copy";
+    min-height: 216px;
+  }
+  .feature:nth-child(even) { grid-template-areas: "copy photo"; }
+  .feature .photo {
+    position: absolute;
+    inset: 0;
+    grid-area: photo;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .feature-copy { grid-area: copy; align-self: center; }
+}
 
 .skills { background: var(--light); }
 .skill-list { margin-bottom: 27px; border-top: 1px solid var(--line); }
