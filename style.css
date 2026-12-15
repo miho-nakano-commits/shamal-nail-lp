@@ -59,8 +59,10 @@ h2 em { font-style: normal; color: var(--rose); }
 .cta:hover { background: #633747; }
 .cta img { flex: 0 0 21px; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .cta { animation: cta-pulse 2s ease-in-out infinite; }
+.cta { animation: cta-pulse 2s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cta { animation: none; }
 }
 @keyframes cta-pulse {
   0%, 100% { transform: scale(1); }
