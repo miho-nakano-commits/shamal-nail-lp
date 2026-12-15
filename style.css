@@ -47,16 +47,16 @@ h2 em { font-style: normal; color: var(--rose); }
   padding: 11px 9px;
   text-align: center;
   color: #fff;
-  background: var(--rose-deep);
+  background: linear-gradient(110deg, #bd1b55, #981644);
   border: 1px solid transparent;
   border-radius: 5px;
-  box-shadow: 0 5px 12px #5e344227;
+  box-shadow: 0 5px 14px #98164445;
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.45;
   text-decoration: none;
 }
-.cta:hover { background: #633747; }
+.cta:hover { background: #89113b; }
 .cta img { flex: 0 0 21px; }
 
 .cta { animation: cta-pulse 2s ease-in-out infinite; }
@@ -257,9 +257,7 @@ h2 em { font-style: normal; color: var(--rose); }
   max-width: 320px;
   margin-inline: auto;
   border-radius: 999px;
-  background: var(--berry);
 }
-.skills .cta:hover { background: #743049; }
 
 @media (min-width: 500px) {
   .skills .section-head br { display: none; }
@@ -297,9 +295,7 @@ details p { padding: 0 7px 13px 28px; color: var(--muted); }
 .session-topics li + li { border-top: 1px solid #98736c; }
 .session-topics li::before { content: ""; flex: 0 0 5px; height: 5px; border: 1px solid #f2cdb0; transform: rotate(45deg); margin-bottom: 3px; }
 .session-lead { margin-block: 20px 15px; text-align: center; font-size: .96rem; }
-.session .cta { background: #e9c6c8; color: #422b32; }
-.session .cta:hover { background: #f2d5d7; }
-.session .cta img { filter: brightness(0) saturate(100%) opacity(.76); }
+.session .cta { border-color: #f0a8c2; }
 .session .cta:focus-visible { outline-color: #f2cdb0; }
 .footer { padding: 21px 16px 25px; text-align: center; font-size: .81rem; line-height: 1.6; background: #392a29; color: #f8ebe4; }
 .footer a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .2em; }
