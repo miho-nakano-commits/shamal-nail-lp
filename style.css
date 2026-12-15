@@ -26,8 +26,8 @@ ul { list-style: none; padding: 0; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 :focus-visible { outline: 3px solid #8b5c39; outline-offset: 4px; }
-.lp { width: 100%; max-width: 430px; margin-inline: auto; background: var(--paper); box-shadow: 0 0 56px #563b2717; }
-.hero, .section { padding-inline: clamp(16px, 5.6vw, 25px); }
+.lp { width: 100%; max-width: 768px; margin-inline: auto; background: var(--paper); box-shadow: 0 0 56px #563b2717; }
+.hero, .section { padding-inline: clamp(16px, 5.6vw, 32px); }
 .section { padding-block: 59px 62px; }
 .section-head { margin: 0 auto 27px; text-align: center; }
 .section-head p { margin-top: 15px; color: var(--muted); }
