@@ -118,7 +118,7 @@ h2 em { font-style: normal; color: var(--rose); }
 }
 .feature .photo, .skill .photo { object-fit: cover; width: 100%; height: auto; }
 .feature .photo { aspect-ratio: 5 / 3; }
-.feature--3 .photo { object-position: 50% 58%; }
+.feature--3 .photo { aspect-ratio: 5 / 4; object-position: 50% 54%; }
 .feature-copy { padding: clamp(18px, 4vw, 32px); }
 .feature h3 { margin-bottom: 8px; font-size: clamp(1.19rem, 3vw, 1.47rem); }
 .feature p, .skill p { color: var(--muted); }
