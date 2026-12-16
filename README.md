@@ -2,7 +2,7 @@
 
 [確認用プレビュー](https://miho-nakano-commits.github.io/shamal-nail-lp/) · [GitHubリポジトリ](https://github.com/miho-nakano-commits/shamal-nail-lp)
 
-アイボリー、くすみピンク、ダークブラウンを軸に、自然光の作業風景を組み合わせました。最大768pxの縦長レイアウトで、画面幅に合わせて写真とカードの配置が変わります。ファーストビューはネイルの学習風景、特徴は画面幅600px以上で写真と文章を左右交互に配置、スキルは写真付きのカードにしています。
+アイボリー、明るいコーラルピンク、ブラウンを軸に、自然光の作業風景を組み合わせました。最大768pxの縦長レイアウトで、画面幅に合わせて写真とカードの配置が変わります。ファーストビューはネイルの学習風景、特徴は画面幅600px以上で写真と文章を左右交互に配置、スキルは写真付きのカードにしています。
 
 ## ファイル
 
@@ -38,7 +38,7 @@
 
 | ファイル | 配置・内容 |
 | --- | --- |
-| `main-visual.webp` | ファーストビュー・SNS共有用。ネイルを学ぶ人物 |
+| `main-visual.webp` | ファーストビュー・SNS共有用。笑顔でネイルチップに模様を描く人物 |
 | `nail-tips.webp` | ファーストビュー。完成したネイルチップ |
 | `nail-tools.webp` | ファーストビュー。ネイル用品 |
 | `feature-01.webp` | 技術指導を受ける様子 |
@@ -61,11 +61,11 @@
 <details>
 <summary>画像生成プロンプト</summary>
 
-各素材の指示文に、以下の共通指示を続けて生成しました。
+補助写真の生成では、各素材の指示文に以下の共通指示を加えました。ファーストビューのメイン写真は一覧にある指示文で再生成しました。
 
 > Photorealistic original editorial photography for a mobile landing page about learning nail work at a Japanese vocational support center. Soft clear natural window daylight, sophisticated ivory, oak, warm greige and dusty mauve palette, true skin tones and plausible nail practice tools, welcoming ordinary workshop, simple quiet background, no luxury salon atmosphere, no watermarks, no logos, no legible text, standalone photo only. Make the visual instantly readable on a small screen.
 
-- `main-visual.webp` — Horizontal 3:2 composition; documentary photo of an adult Japanese woman in a taupe linen apron in a calm vocational support workshop, seated at an oak table learning to paint one small press-on nail tip mounted on a stand. Show face, concentrating, and hands in bottom center; softly lit window and shelves, frame for a 375px wide website hero crop.
+- `main-visual.webp` — Original photorealistic horizontal 3:2 editorial hero photograph for a Japanese nail-making vocational support center. An adult Japanese woman in a cream blouse and light dusty peach apron is sitting at a light natural wood table, making a pale pink press-on nail with a small fine nail art brush and a brass nail tip stand. Her face is clearly visible in three-quarter view and she has a genuinely happy, bright natural smile, with cheeks raised and eyes softly crinkled, visibly enjoying admiring the nail she is painting. Keep her face and the nail painting action both in the central safe area of the image, around 52% across, with headroom and space below the hands for a shallow responsive crop. Soft, bright diffuse daylight from a large window, luminous warm-white walls and airy cream and blush tones, welcoming modest workshop, pale pink nail tools and clean neutral work surfaces. Natural flattering color on the face, visible eyes and human warmth. Realistic anatomy, fingers, believable small nail brush, one small nail tip mounted on the stand. Photo only, no poster layout, lettering, signs, logos or watermark.
 - `nail-tips.webp` — Square top-down still life of a set of five finished press-on nail tips on an ivory ceramic dish, sophisticated sheer mauve, translucent beige, tortoiseshell and subtle gold flecks, compact flat lay.
 - `nail-tools.webp` — Square still life of clean nail workshop equipment on an oatmeal cloth: one file, small brush, closed unbranded gel bottles and clear swatch fan. Tidy diagonal arrangement, simple sparse composition.
 - `feature-01.webp` — Wide shot of a Japanese woman staff member seated beside an adult Japanese male learner, demonstrating detailed work on a single artificial practice tip at a pale wooden table in an everyday vocational support workshop.
