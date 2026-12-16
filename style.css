@@ -121,6 +121,23 @@ h2 em {
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
+.hero-provider {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-top: 13px;
+  color: var(--rose-deep);
+  font-size: clamp(.8rem, 3vw, .94rem);
+  font-weight: 700;
+  line-height: 1.55;
+}
+.hero-provider::before {
+  content: "";
+  flex: 0 0 12px;
+  height: 1px;
+  translate: 0 -.32em;
+  background: currentColor;
+}
 .hero-visual { height: auto; aspect-ratio: 1.61; position: relative; }
 .hero-main { width: 91%; height: 91%; object-fit: cover; object-position: 52% 58%; border-radius: 12px clamp(33px, 10vw, 70px) 12px 12px; box-shadow: 0 5px 19px #9e62531a; }
 .hero-tips, .hero-tools { position: absolute; object-fit: cover; border: 3px solid var(--paper); box-shadow: 0 3px 11px #543b3720; }
