@@ -76,18 +76,18 @@ h2 em {
 }
 
 .hero {
-  --hero-gutter: clamp(16px, 5.6vw, 32px);
-  padding-inline: var(--hero-gutter);
-  padding-bottom: 32px;
+  padding-block: clamp(16px, 3.3vw, 24px) 32px;
   background: radial-gradient(ellipse at 4% 25%, #fce3de, transparent 55%), linear-gradient(#fffdf9, #fff7f1);
 }
 .hero-audience {
-  margin-inline: calc(-1 * var(--hero-gutter));
-  padding: 12px var(--hero-gutter);
-  background: linear-gradient(110deg, #facdbe, #fbe0d8);
-  color: #603b35;
-  text-align: center;
-  font-size: clamp(.88rem, 3.9vw, 1.12rem);
+  width: fit-content;
+  max-width: 100%;
+  padding: 5px 11px;
+  border: 1px solid #edc9be;
+  border-radius: 999px;
+  background: #fbe1d9;
+  color: #69453f;
+  font-size: clamp(.78rem, 3.2vw, .9rem);
   font-weight: 700;
   line-height: 1.5;
   letter-spacing: .025em;
