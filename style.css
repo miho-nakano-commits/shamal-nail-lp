@@ -223,6 +223,7 @@ h2 em { color: var(--rose); font-style: normal; }
 }
 .hero-points strong { color: var(--rose-dark); font-size: 1.27em; }
 .hero-points li:last-child span { white-space: nowrap; }
+.hero-points small { display: block; margin-top: 2px; font: 600 clamp(.65rem, 2.6vw, .81rem)/1.4 var(--sans); }
 .hero > .cta { width: min(396px, calc(100% - 2 * var(--gutter))); }
 
 @media (min-width: 620px) {
@@ -292,22 +293,6 @@ h2 em { color: var(--rose); font-style: normal; }
   .needs li { padding-block: 22px; }
   .needs ul::after { width: 92px; }
 }
-
-/* 漫画 */
-.story { background: url("img/paper-grain.svg"), #fffaf3; }
-.story .section-head { text-align: center; }
-.story .section-head p { margin-inline: auto; }
-.story .eyebrow { padding-inline: 16px; border-bottom: 1px solid #c9967d; }
-.story-panels {
-  width: min(100%, 584px);
-  min-height: 136px;
-  margin: 0 auto 25px;
-  border: 1px solid var(--line);
-  border-radius: 55px 9px;
-  background: url("img/botanical.svg") right 11px bottom 8px / auto 83px no-repeat, linear-gradient(150deg, #fff8f0, #f7e7de);
-}
-.story-panels img { width: 100%; height: auto; }
-.story-panels:has(img) { min-height: 0; border: 0; border-radius: 0; background: none; }
 
 /* 5つの特徴 */
 .features {

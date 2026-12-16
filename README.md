@@ -8,7 +8,7 @@
 
 | ファイル | 内容 |
 | --- | --- |
-| `index.html` | LP本体。8つのセクション、FAQ、4か所の予約リンク、SEO・OGP設定 |
+| `index.html` | LP本体。7つのセクション、FAQ、3か所の予約リンク、SEO・OGP設定 |
 | `style.css` | 768pxの表示幅、配色、文字組み、レイアウト |
 | `img/` | 生成写真13枚、公式サイトのロゴ画像、SVG5点 |
 | `.nojekyll` | GitHub Pagesで静的ファイルをそのまま配信 |
@@ -18,8 +18,7 @@
 
 1. フォルダ内の `index.html` をブラウザで開くとローカルで確認できます。必要に応じて、このフォルダで `python3 -m http.server 8080` を実行し、[ローカルプレビュー](http://localhost:8080/)を開いてください。
 2. 本文は `index.html` のセクションコメント、配色は `style.css` 冒頭の変数が目印です。画像は `img/` に入れ、相対パス、縦横の寸法、altを記載します。
-3. 漫画が完成したら、`index.html` の `.story-panels` 内に画像を追加します。分割する場合も読む順番に並べ、各画像に寸法と内容に合うaltを設定してください。
-4. 変更ブランチからプルリクエストを作成し、レビュー後に `main` にマージします。Pagesの公開元は `main` のルートです。Actionsの「pages build and deployment」が成功したら、確認用URLで表示を確認してください。[GitHub Pagesの公開元設定](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+3. 変更ブランチからプルリクエストを作成し、レビュー後に `main` にマージします。Pagesの公開元は `main` のルートです。Actionsの「pages build and deployment」が成功したら、確認用URLで表示を確認してください。[GitHub Pagesの公開元設定](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## 共同編集とCodex連携
 
@@ -31,7 +30,7 @@
 
 - ネイルの作業・学習内容、工賃の金額と支給条件、利用条件、受給者証の取得サポートを事業所で確認してください。
 - CTAは参考LPと同じTimeRexを使用しています。予約ページの表示名は「就労支援B型事業所シャマル　利用者面談」です。ネイルの説明会予約にも同じ受付を使うか確認してください。
-- 漫画の差し込み後に通読とサイズを確認してください。利用者様の声3名分は参考LP掲載の文面です。
+- 利用者様の声3名分は参考LP掲載の文面です。
 - 確認用のHTMLには検索除外用の `noindex, nofollow` を設定しています。本番公開時に掲載内容、予約先、OGPのURL、検索設定を更新してください。
 
 ## 画像素材
