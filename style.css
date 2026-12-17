@@ -206,7 +206,8 @@ h2 em { color: var(--rose); font-style: normal; }
   text-align: center;
 }
 .hero-points strong { color: var(--rose-dark); font-size: 1.27em; }
-.hero-pro strong { font-size: clamp(.86rem, 3.8vw, 1.2rem); white-space: nowrap; }
+.hero-points .hero-pro { line-height: 1.32; }
+.hero-pro strong { font-size: clamp(.82rem, 3.5vw, 1.12rem); white-space: nowrap; }
 .hero-points li:last-child span { white-space: nowrap; }
 .hero-points small { display: block; margin-top: 2px; font: 600 clamp(.65rem, 2.6vw, .81rem)/1.4 var(--sans); }
 .hero > .cta { width: min(396px, calc(100% - 2 * var(--gutter))); }
