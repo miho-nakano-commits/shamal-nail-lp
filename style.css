@@ -222,6 +222,7 @@ h2 em { color: var(--rose); font-style: normal; }
   text-align: center;
 }
 .hero-points strong { color: var(--rose-dark); font-size: 1.27em; }
+.hero-pro strong { font-size: clamp(.86rem, 3.8vw, 1.2rem); white-space: nowrap; }
 .hero-points li:last-child span { white-space: nowrap; }
 .hero-points small { display: block; margin-top: 2px; font: 600 clamp(.65rem, 2.6vw, .81rem)/1.4 var(--sans); }
 .hero > .cta { width: min(396px, calc(100% - 2 * var(--gutter))); }
@@ -356,6 +357,7 @@ h2 em { color: var(--rose); font-style: normal; }
 }
 .skills .section-head { text-align: right; }
 .skills .section-head p { margin-inline-start: auto; }
+.skills .section-head strong { color: var(--rose-dark); }
 .skills .eyebrow { border-bottom: 1px solid #bc8b74; }
 .skill-list { display: grid; margin-bottom: 36px; }
 .skill { display: grid; grid-template-columns: clamp(71px, 23vw, 133px) minmax(0,1fr); gap: clamp(12px, 3.5vw, 22px); align-items: center; padding: 18px 0; border-bottom: 1px solid #d7b4a5; }
