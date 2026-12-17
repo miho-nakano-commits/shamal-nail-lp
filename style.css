@@ -91,7 +91,7 @@ h2 em { color: var(--rose); font-style: normal; }
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  min-height: clamp(397px, 105vw, 546px);
+  min-height: clamp(455px, 121vw, 603px);
   padding: clamp(20px, 6vw, 31px) var(--gutter) 24px;
   background: radial-gradient(ellipse at 80% 35%, #f3ddd1, transparent 80%);
 }
@@ -118,7 +118,7 @@ h2 em { color: var(--rose); font-style: normal; }
   line-height: 1.55;
 }
 .hero-audience strong, .hero-lead strong { color: var(--rose-dark); }
-.hero-copy { max-width: 100%; margin-top: clamp(17px, 4vw, 27px); }
+.hero-copy { max-width: 100%; margin-top: clamp(65px, 18vw, 89px); }
 .hero h1 {
   font: 600 clamp(1.65rem, 7.25vw, 2.78rem)/1.29 var(--serif);
   color: #492f27;
@@ -137,7 +137,7 @@ h2 em { color: var(--rose); font-style: normal; }
 .hero-visual {
   position: absolute;
   z-index: -2;
-  inset: clamp(133px, 37vw, 181px) 0 0;
+  inset: clamp(204px, 57vw, 278px) 0 0;
 }
 .hero-main {
   width: 100%;
@@ -213,10 +213,10 @@ h2 em { color: var(--rose); font-style: normal; }
 
 @media (min-width: 620px) {
   .hero-stage { min-height: clamp(395px, 62vw, 465px); padding-top: 37px; }
-  .hero-copy { max-width: 72%; }
+  .hero-copy { max-width: 65%; margin-top: clamp(82px, 12vw, 106px); }
   .hero h1 { font-size: clamp(1.85rem, 5.5vw, 2.65rem); }
-  .hero-visual { inset: 0; }
-  .hero-main { object-position: 66% 44%; mask-image: linear-gradient(90deg, transparent 2%, #0008 35%, #000 62%); }
+  .hero-visual { inset: 0 0 0 28%; }
+  .hero-main { object-position: 34% 44%; mask-image: linear-gradient(90deg, transparent 1%, #0008 23%, #000 43%); }
   .hero-lead { margin-top: 17px; }
   .hero-lower { grid-template-columns: minmax(0, 27fr) minmax(0, 73fr); }
   .hero-still { position: relative; inset: auto; width: auto; margin-top: -13px; }
