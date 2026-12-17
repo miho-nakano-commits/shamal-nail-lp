@@ -311,6 +311,8 @@ h2 em { color: var(--rose); font-style: normal; }
 }
 .feature--3 .photo { object-position: 50% 40%; }
 .feature h3 { text-wrap: balance; }
+.feature--1 h3 { font-size: clamp(1.13rem, 3.15vw, 1.36rem); }
+.feature--1 h3 strong { white-space: nowrap; }
 .feature--2 p + p { margin-top: 10px; }
 .feature h3, .skill h3 { margin-bottom: 7px; }
 .feature p, .skill p { color: var(--muted); }
@@ -411,7 +413,7 @@ h2 em { color: var(--rose); font-style: normal; }
   background: url("img/paper-grain.svg"), radial-gradient(ellipse at 100% 24%, #edcfc5, transparent 63%), #faede7;
 }
 .skills .section-head { text-align: right; }
-.skills .section-head p { margin-inline-start: auto; }
+.skills .section-head p { max-width: none; font-size: clamp(.92rem, 2.35vw, 1rem); }
 .skills .section-head strong { color: var(--rose-dark); }
 .skills .eyebrow { border-bottom: 1px solid #bc8b74; }
 .skill-list { display: grid; margin-bottom: 36px; }
