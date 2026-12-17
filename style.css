@@ -363,12 +363,9 @@ h2 em { color: var(--rose); font-style: normal; }
 .skill .index { margin-bottom: 4px; font-size: 1.27rem; }
 .skill p { line-height: 1.75; }
 .skill h3 { font-size: clamp(1.08rem, 4.25vw, 1.42rem); }
-.skill:first-child { position: relative; display: block; margin-bottom: 7px; padding: 0; border-bottom: 0; }
-.skill:first-child .photo { width: 100%; aspect-ratio: 1.74; border-radius: 90px 12px 56px 12px; outline: none; }
-.skill:first-child .skill-copy { position: relative; margin: -25px 10px 0 auto; width: min(91%, 450px); padding: 16px 17px; background: #fffaf3; border: 1px solid #dec1af; border-radius: 11px 31px; }
 @media (min-width: 600px) {
-  .skill:not(:first-child) { margin-inline: 7% 2%; }
-  .skill:nth-child(odd):not(:first-child) { margin-inline: 17% 2%; }
+  .skill { margin-inline: 7% 2%; }
+  .skill:nth-child(odd) { margin-inline: 17% 2%; }
 }
 
 /* 利用者様の声 */
